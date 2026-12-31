@@ -16,7 +16,7 @@
     },
     "historical_note": "Historical seed restricted to OUT-FROM-START cases that are publicly documented. Partial absences (injuries mid-tournament) are noted but excluded from calibration to keep the signal clean.",
     "compiled_at": "2026-05-17",
-    "current_updated_at": "2026-12-30T16:43:31.817Z",
+    "current_updated_at": "2026-12-31T16:54:50.843Z",
     "current_source": "transfermarkt squad pages (injury flag)"
   },
   "historical": {
@@ -99,7 +99,7 @@
         "player": "Mounsef Bakrar",
         "position": "ATT",
         "minutes_qual": 0,
-        "market_value_mil": 3,
+        "market_value_mil": 2.5,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
@@ -292,13 +292,6 @@
         "reason": "Injured (flagged by transfermarkt)"
       },
       {
-        "player": "Keny Arroyo",
-        "position": "WG",
-        "minutes_qual": 0,
-        "market_value_mil": 14,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
         "player": "Gonzalo Plata",
         "position": "WG",
         "minutes_qual": 0,
@@ -363,13 +356,6 @@
         "reason": "Injured (flagged by transfermarkt)"
       },
       {
-        "player": "Bradley Barcola",
-        "position": "WG",
-        "minutes_qual": 0,
-        "market_value_mil": 100,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
         "player": "Désiré Doué",
         "position": "WG",
         "minutes_qual": 0,
@@ -377,28 +363,13 @@
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "GER": [
-      {
-        "player": "Derry Scherhant",
-        "position": "WG",
-        "minutes_qual": 0,
-        "market_value_mil": 30,
-        "reason": "Injured (flagged by transfermarkt)"
-      }
-    ],
+    "GER": [],
     "GHA": [
       {
         "player": "Lawrence Ati Zigi",
         "position": "GK",
         "minutes_qual": 0,
         "market_value_mil": 1.2,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
-        "player": "Mohammed Salisu",
-        "position": "CB",
-        "minutes_qual": 0,
-        "market_value_mil": 9,
         "reason": "Injured (flagged by transfermarkt)"
       },
       {
@@ -514,13 +485,6 @@
         "minutes_qual": 0,
         "market_value_mil": 20,
         "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
-        "player": "Cody Gakpo",
-        "position": "WG",
-        "minutes_qual": 0,
-        "market_value_mil": 75,
-        "reason": "Injured (flagged by transfermarkt)"
       }
     ],
     "NOR": [
@@ -576,13 +540,6 @@
     ],
     "QAT": [
       {
-        "player": "Pedro Miguel",
-        "position": "FB",
-        "minutes_qual": 0,
-        "market_value_mil": 0.15,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
         "player": "Akram Afif",
         "position": "WG",
         "minutes_qual": 0,
@@ -632,13 +589,6 @@
       }
     ],
     "SUI": [
-      {
-        "player": "Gregor Kobel",
-        "position": "GK",
-        "minutes_qual": 0,
-        "market_value_mil": 40,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
       {
         "player": "Sascha Britschgi",
         "position": "FB",
