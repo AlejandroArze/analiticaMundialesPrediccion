@@ -16,7 +16,7 @@
     },
     "historical_note": "Historical seed restricted to OUT-FROM-START cases that are publicly documented. Partial absences (injuries mid-tournament) are noted but excluded from calibration to keep the signal clean.",
     "compiled_at": "2026-05-17",
-    "current_updated_at": "2026-12-31T16:54:50.843Z",
+    "current_updated_at": "2027-01-01T17:02:01.748Z",
     "current_source": "transfermarkt squad pages (injury flag)"
   },
   "historical": {
@@ -91,13 +91,6 @@
       {
         "player": "Ahmed Touba",
         "position": "CB",
-        "minutes_qual": 0,
-        "market_value_mil": 2.5,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
-        "player": "Mounsef Bakrar",
-        "position": "ATT",
         "minutes_qual": 0,
         "market_value_mil": 2.5,
         "reason": "Injured (flagged by transfermarkt)"
@@ -178,17 +171,10 @@
         "reason": "Injured (flagged by transfermarkt)"
       },
       {
-        "player": "Carlos Augusto",
-        "position": "FB",
+        "player": "Endrick",
+        "position": "ATT",
         "minutes_qual": 0,
-        "market_value_mil": 30,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
-        "player": "Wesley",
-        "position": "FB",
-        "minutes_qual": 0,
-        "market_value_mil": 45,
+        "market_value_mil": 40,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
@@ -252,17 +238,17 @@
     ],
     "CRO": [
       {
+        "player": "Mateo Kovačić",
+        "position": "CM",
+        "minutes_qual": 0,
+        "market_value_mil": 8,
+        "reason": "Injured (flagged by transfermarkt)"
+      },
+      {
         "player": "Marin Soticek",
         "position": "WG",
         "minutes_qual": 0,
         "market_value_mil": 3,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
-        "player": "Ivan Perišić",
-        "position": "WG",
-        "minutes_qual": 0,
-        "market_value_mil": 1,
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
@@ -285,13 +271,6 @@
     "CZE": [],
     "ECU": [
       {
-        "player": "Pervis Estupiñán",
-        "position": "FB",
-        "minutes_qual": 0,
-        "market_value_mil": 10,
-        "reason": "Injured (flagged by transfermarkt)"
-      },
-      {
         "player": "Gonzalo Plata",
         "position": "WG",
         "minutes_qual": 0,
@@ -299,15 +278,7 @@
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "EGY": [
-      {
-        "player": "Hamza Abdelkarim",
-        "position": "ATT",
-        "minutes_qual": 0,
-        "market_value_mil": 10,
-        "reason": "Injured (flagged by transfermarkt)"
-      }
-    ],
+    "EGY": [],
     "ENG": [
       {
         "player": "Josh King",
@@ -529,15 +500,7 @@
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "POR": [
-      {
-        "player": "Renato Veiga",
-        "position": "CB",
-        "minutes_qual": 0,
-        "market_value_mil": 35,
-        "reason": "Injured (flagged by transfermarkt)"
-      }
-    ],
+    "POR": [],
     "QAT": [
       {
         "player": "Akram Afif",
@@ -588,15 +551,7 @@
         "reason": "Injured (flagged by transfermarkt)"
       }
     ],
-    "SUI": [
-      {
-        "player": "Sascha Britschgi",
-        "position": "FB",
-        "minutes_qual": 0,
-        "market_value_mil": 9,
-        "reason": "Injured (flagged by transfermarkt)"
-      }
-    ],
+    "SUI": [],
     "SWE": [
       {
         "player": "Genesis Antwi",
